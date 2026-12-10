@@ -61,7 +61,7 @@ jobs:
       - name: Run investment news pipeline
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
           DAILY_LIMIT: ${{ vars.DAILY_LIMIT || '15' }}
         run: |
           MODE="${{ github.event.inputs.mode || 'run' }}"

@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 # =============================================================================
 # 1. Model & API Runtime Configuration (Checkpoint #3)
 # =============================================================================
-GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 DAILY_LIMIT: int = int(os.getenv("DAILY_LIMIT", "15"))
 MAX_PER_RUN: int = int(os.getenv("MAX_PER_RUN", "15"))
 API_DELAY_SECONDS: float = max(2.5, float(os.getenv("API_DELAY_SECONDS", "3.0")))

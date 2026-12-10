@@ -18,7 +18,7 @@ from datetime import datetime, timedelta
 
 from dotenv import load_dotenv
 
-from .analyzer import NewsAnalyzer, QuotaExhaustedError, TransientAPIError
+from .analyzer import FatalAPIError, NewsAnalyzer, QuotaExhaustedError, TransientAPIError
 from .config import (
     DAILY_LIMIT,
     GEMINI_MODEL,
@@ -192,6 +192,11 @@ def step_analyze(
         except QuotaExhaustedError as exc:
             # Checkpoint #3: IMMEDIATELY break on 429 so remaining pending items are NOT flooded with errors
             logger.error("Quota exhausted (HTTP 429). Aborting remaining queue immediately: %s", exc)
+            stopped_quota = 1
+            break
+        except FatalAPIError as exc:
+            # Immediately break on 401/403/404 (invalid key or deprecated model) without flooding rows
+            logger.error("Fatal API/model error. Aborting remaining queue immediately: %s", exc)
             stopped_quota = 1
             break
         except TransientAPIError as exc:

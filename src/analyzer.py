@@ -19,6 +19,10 @@ class QuotaExhaustedError(RuntimeError):
     """Raised when Gemini API returns persistent HTTP 429 quota exhaustion."""
 
 
+class FatalAPIError(RuntimeError):
+    """Raised on non-recoverable auth/model errors (HTTP 401/403/404)."""
+
+
 class TransientAPIError(RuntimeError):
     """Raised when Gemini API fails transiently (e.g. HTTP 503) after retries."""
 
@@ -99,6 +103,14 @@ def _is_quota_429(exc: Exception) -> bool:
         return True
     msg = str(exc).lower()
     return "429" in msg or "resource_exhausted" in msg or "quota" in msg
+
+
+def _is_fatal_config_error(exc: Exception) -> bool:
+    code = getattr(exc, "code", None) or getattr(exc, "status_code", None)
+    if code in (401, 403, 404):
+        return True
+    msg = str(exc).lower()
+    return any(tok in msg for tok in ("404 not_found", "api key not valid", "permission_denied", "no longer available"))
 
 
 def _is_transient_503(exc: Exception) -> bool:
@@ -195,6 +207,9 @@ class NewsAnalyzer:
                 is_429 = _is_quota_429(exc)
                 is_503 = _is_transient_503(exc)
 
+                if _is_fatal_config_error(exc):
+                    raise FatalAPIError(f"API 설정/모델 오류: {exc}") from exc
+
                 if not (is_429 or is_503):
                     raise
 
@@ -259,7 +274,7 @@ class NewsAnalyzer:
             if _url_retrieval_failed(response):
                 logger.info("url_context retrieval blocked for %s -> marking restricted", article.url)
                 url_restricted = True
-        except (QuotaExhaustedError, TransientAPIError):
+        except (QuotaExhaustedError, FatalAPIError, TransientAPIError):
             raise
         except Exception as exc:
             # Tool invocation or URL fetch error -> fallback to title + RSS summary

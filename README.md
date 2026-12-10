@@ -8,7 +8,7 @@
 
 - **대칭 RSS 수집 & 2단계 중복 제거:** 한국경제·매일경제(국장)와 CNBC(미장) 피드를 1:1 교차 적재하며, 정규화 URL 일치 및 제목 핵심 키워드 유사도(65% 이상) 중복을 자동 제거합니다.
 - **1차 키워드 스크리닝 & 시장 교대 판독:** 금리·CPI·고용·수출입·실적·공시 등 핵심 지표에 가점을, 이벤트·MOU·특징주에 감점을 부여해 직전 완료 시장의 반대 시장(`미장 ↔ 국장`)에서 최고점 기사를 선발합니다.
-- **팩트 중심 AI 판독 (`gemini-2.5-flash`):**
+- **팩트 중심 AI 판독 (`gemini-3.5-flash-lite`):**
   - 4대 유형(`#분석` / `#사실` / `#전달` / `#홍보`) 및 가중치(`최상` / `상` / `중` / `하`) 자동 분류
   - 유효 시계열(`초단기` ~ `장기`)과 검증/소멸 트리거 명시
   - 4단계 사고 연결(`Macro → Trend → Meso → Micro`) 및 모르는 영역·1차 공식 출처(`DART`, `ECOS`, `FRED`, `BLS`, `SEC` 등) 정리
@@ -45,7 +45,7 @@ git push -u origin main
    - Name: `GEMINI_API_KEY`
    - Secret: 발급받은 API 키 붙여넣기
 
-> 선택 사항: 같은 화면의 **Variables** 탭에서 `GEMINI_MODEL`(기본 `gemini-2.5-flash`)이나 `DAILY_LIMIT`(기본 `15`)을 코드 수정 없이 변경할 수 있습니다.
+> 선택 사항: 같은 화면의 **Variables** 탭에서 `GEMINI_MODEL`(기본 `gemini-3.5-flash-lite`)이나 `DAILY_LIMIT`(기본 `15`)을 코드 수정 없이 변경할 수 있습니다.
 
 ### 3. GitHub Pages 활성화 (모바일 웹 뷰어)
 1. GitHub 저장소 → **Settings** → **Pages**
