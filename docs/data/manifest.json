@@ -1,10 +1,17 @@
 {
-  "updated_at": "2026-12-10 21:30",
-  "today": "2026-12-10",
+  "updated_at": "2026-12-11 06:59",
+  "today": "2026-12-11",
   "today_done": 15,
-  "total_pending": 180,
+  "total_pending": 214,
   "total_error": 0,
   "dates": [
+    {
+      "date": "2026-12-11",
+      "done": 15,
+      "done_no_pr": 15,
+      "kr": 7,
+      "us": 8
+    },
     {
       "date": "2026-12-10",
       "done": 15,
