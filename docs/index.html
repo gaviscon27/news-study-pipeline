@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light" data-font="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>국장·미장 뉴스 판독 | 투자 공부 브리핑</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sticky Header -->
+    <header class="top-header">
+      <div class="header-row">
+        <div class="brand">
+          <span class="brand-icon" aria-hidden="true">📈</span>
+          <div>
+            <h1 class="brand-title">국장·미장 뉴스 판독</h1>
+            <p class="brand-meta" id="statusMeta">데이터를 불러오는 중...</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="btnFontSize" title="글자 크기 조절 (3단계)">
+            가+
+          </button>
+          <button type="button" class="icon-btn" id="btnTheme" title="다크/라이트 모드 전환" aria-label="테마 전환">
+            🌙
+          </button>
+          <button type="button" class="primary-btn" id="btnExtraRun">
+            ▶ 추가 판독
+          </button>
+        </div>
+      </div>
+
+      <!-- Date Navigation -->
+      <div class="date-nav" aria-label="날짜 이동">
+        <button type="button" class="nav-btn" id="btnPrevDate">◀ 이전날</button>
+        <select id="dateSelect" class="date-select" aria-label="조회 날짜 선택">
+          <option value="">날짜 로딩 중...</option>
+        </select>
+        <button type="button" class="nav-btn" id="btnNextDate">다음날 ▶</button>
+      </div>
+
+      <!-- Filter Tabs -->
+      <nav class="tab-bar" role="tablist" aria-label="뉴스 필터">
+        <button type="button" class="tab-btn active" role="tab" data-tab="all_no_pr">
+          🔥 전체 <span class="tab-sub">(홍보제외)</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" data-tab="core">
+          ⭐ 핵심만 <span class="tab-sub">(#분석·#사실)</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" data-tab="us">
+          🇺🇸 미장
+        </button>
+        <button type="button" class="tab-btn" role="tab" data-tab="kr">
+          🇰🇷 국장
+        </button>
+        <button type="button" class="tab-btn" role="tab" data-tab="all_with_pr">
+          홍보포함 전체
+        </button>
+      </nav>
+
+      <!-- Sub-toolbar: Count + Search + Sort -->
+      <div class="toolbar-row">
+        <div class="toolbar-left">
+          <span class="count-pill" id="visibleCount">0건</span>
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            placeholder="제목·키워드 검색..."
+            aria-label="기사 검색"
+          />
+        </div>
+        <div class="toolbar-right">
+          <div class="sort-toggle" role="group" aria-label="정렬 기준">
+            <button type="button" class="sort-btn active" data-sort="priority">🔥 우선순위</button>
+            <button type="button" class="sort-btn" data-sort="latest">🕒 최신순</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="feed-container" id="feedContainer">
+      <div class="empty-state" id="loadingState">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>판독 리포트를 불러오는 중입니다...</p>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p>팩트 및 1차 공식 데이터 기반 투자 공부용 뉴스 브리핑 · 투자 권유 아님</p>
+    </footer>
+  </div>
+
+  <!-- Floating Selective Obsidian Export Bar -->
+  <aside class="basket-bar hidden" id="basketBar" aria-live="polite">
+    <div class="basket-inner">
+      <div class="basket-info">
+        <span class="basket-count" id="basketCount">0건 선택됨</span>
+        <button type="button" class="text-link-btn" id="btnClearBasket">전체 해제</button>
+      </div>
+      <div class="basket-actions">
+        <button type="button" class="basket-btn primary" id="btnCopySelected">
+          📋 일괄 복사
+        </button>
+        <button type="button" class="basket-btn" id="btnDownloadSelected">
+          ⬇️ .md 저장
+        </button>
+        <button type="button" class="basket-btn obsidian" id="btnOpenObsidian">
+          🟣 옵시디언
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Extra Run Modal ([▶ 추가 판독]) -->
+  <div class="modal-backdrop hidden" id="extraRunModal" role="dialog" aria-modal="true" aria-labelledby="extraModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="extraModalTitle">▶ 추가 판독 실행</h2>
+        <button type="button" class="modal-close" id="btnCloseModal" aria-label="닫기">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-desc">
+          GitHub Actions의 뉴스 판독 워크플로우를 원격으로 실행합니다.
+          완료 후 약 1~2분 뒤 페이지를 새로고침하면 새 리포트가 반영됩니다.
+        </p>
+
+        <div class="form-group">
+          <label for="inputRepo">GitHub 저장소 (<code>owner/repo</code>)</label>
+          <input type="text" id="inputRepo" placeholder="예: your-id/news-study-pipeline" />
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="selectRunMode">실행 모드</label>
+            <select id="selectRunMode">
+              <option value="analyze">추가 판독 (대기열 분석)</option>
+              <option value="run">새 RSS 수집 + 판독</option>
+              <option value="reset-errors">오류 행 복구 후 판독</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="selectMaxArticles">추가 판독 건수</label>
+            <select id="selectMaxArticles">
+              <option value="3">3건</option>
+              <option value="5" selected>5건</option>
+              <option value="10">10건</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="inputPat">
+            GitHub Fine-Grained Token <span class="label-hint">(선택 · 기기 브라우저에만 저장)</span>
+          </label>
+          <input
+            type="password"
+            id="inputPat"
+            placeholder="ghp_... 또는 github_pat_... (Actions: Read and write 권한)"
+            autocomplete="off"
+          />
+          <small class="help-text">
+            토큰을 저장하면 버튼 한 번으로 바로 실행됩니다. 토큰 없이 사용하려면 아래 'GitHub Actions에서 직접 실행' 버튼을 누르세요.
+          </small>
+        </div>
+
+        <div class="modal-status hidden" id="dispatchStatus"></div>
+      </div>
+      <div class="modal-footer">
+        <a
+          id="linkActionsDirect"
+          class="secondary-btn"
+          href="https://github.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub Actions에서 직접 실행 ↗
+        </a>
+        <button type="button" class="primary-btn" id="btnTriggerWorkflow">
+          지금 원격 실행
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

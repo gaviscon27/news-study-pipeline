@@ -1,0 +1,101 @@
+name: News Study Pipeline
+
+on:
+  schedule:
+    # 매일 새벽 04:00 KST (UTC 19:00) — 1차 수집·판독
+    - cron: "0 19 * * *"
+    # 매일 새벽 06:00 KST (UTC 21:00) — 2차 수집·판독 (이미 일일 한도 달성 시 자동 스킵)
+    - cron: "0 21 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "실행 모드 (run: 수집+판독 / analyze: 추가판독 / collect: 수집만 / reset-errors: 오류복구+판독)"
+        required: true
+        default: "run"
+        type: choice
+        options:
+          - run
+          - analyze
+          - collect
+          - reset-errors
+      max_articles:
+        description: "이번 실행 최대 판독 건수"
+        required: true
+        default: "15"
+        type: string
+      ignore_daily_limit:
+        description: "일일 한도(15건)를 넘어 추가 판독 허용 (수동 추가 판독용)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-study-pipeline
+  cancel-in-progress: false
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run investment news pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          DAILY_LIMIT: ${{ vars.DAILY_LIMIT || '15' }}
+        run: |
+          MODE="${{ github.event.inputs.mode || 'run' }}"
+          MAX_ARTICLES="${{ github.event.inputs.max_articles || '15' }}"
+          IGNORE_LIMIT="${{ github.event.inputs.ignore_daily_limit || 'false' }}"
+
+          EXTRA_FLAG=""
+          if [ "$IGNORE_LIMIT" = "true" ]; then
+            EXTRA_FLAG="--ignore-daily-limit"
+          fi
+
+          if [ "$MODE" = "reset-errors" ]; then
+            python -m src.pipeline reset-errors
+            python -m src.pipeline analyze --max-articles "$MAX_ARTICLES" $EXTRA_FLAG
+          elif [ "$MODE" = "collect" ]; then
+            python -m src.pipeline collect
+          elif [ "$MODE" = "analyze" ]; then
+            python -m src.pipeline analyze --max-articles "$MAX_ARTICLES" $EXTRA_FLAG
+          else
+            python -m src.pipeline run --max-articles "$MAX_ARTICLES" $EXTRA_FLAG
+          fi
+
+      - name: Commit and push updated data & viewer JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/ docs/data/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+            exit 0
+          fi
+
+          NOW_KST=$(TZ='Asia/Seoul' date '+%Y-%m-%d %H:%M KST')
+          git commit -m "chore(news): update briefing data ($NOW_KST)"
+          git pull --rebase origin main || true
+          git push
