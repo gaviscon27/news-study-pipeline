@@ -1,5 +1,28 @@
 [
   {
+    "collected_at": "2026-12-12 19:07",
+    "market": "미장",
+    "source": "CNBC Top News",
+    "title": "Data breaches hit European budget airlines including Ryanair and Wizz Air",
+    "url": "https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html",
+    "rss_summary": "Ryanair said the data theft at a payment processor involved passenger names, contact details and booking references, but no payment information.",
+    "status": "미판독",
+    "category": "",
+    "weight": "",
+    "time_horizon": "",
+    "trigger": "",
+    "facts": "",
+    "four_steps": "",
+    "unknowns_and_check": "",
+    "id": "3f5c83c8d34e525f",
+    "original_title": "Data breaches hit European budget airlines including Ryanair and Wizz Air",
+    "published_at": "2026-12-12 18:02",
+    "screen_score": 0,
+    "url_access_restricted": false,
+    "analyzed_at": "",
+    "analyzed_date": ""
+  },
+  {
     "collected_at": "2026-12-12 17:19",
     "market": "국장",
     "source": "매일경제 증권",
