@@ -1,12 +1,12 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15 04:25",
+  "updated_at": "2026-12-15 06:13",
   "counts": {
     "done": 15,
     "done_no_pr": 15,
     "kr": 7,
     "us": 8,
-    "pending": 41,
+    "pending": 60,
     "error": 0
   },
   "articles": [
@@ -28,25 +28,6 @@
       "four_steps": "1) 경기국면(Macro): 인플레이션 압력 재발로 인한 신흥국 통화 긴축 압박 / 2) 트렌드(Trend): 식료품 및 에너지 가격 상승에 따른 물가 목표치 이탈 / 3) 산업(Meso): 인도 내수 소비재, 금융 및 통화정책에 민감한 섹터 / 4) 기업(Micro): 인도 내수 의존 기업들의 마진 압박 및 조달 비용 증가 우려",
       "unknowns_and_check": "원문 접근 제한. 기사만으로는 식품 및 에너지 세부 품목별 기여도, 시장의 금리 인상 선반영 정도, 환율 변동 영향을 정확히 알 수 없음. 점검할 섹터·밸류체인 후보: 인도 내수 금융주, 소비재 섹터 / 반증 및 리스크 변수: 정부의 긴급 농산물 공급 대책 및 유가 하락 여부 / 대조할 1차 공식 출처: 인도 중앙은행(RBI) 통계 및 인도 통계청(MOSPI) 공식 발표 데이터",
       "url_access_restricted": true
-    },
-    {
-      "id": "177eab2bc2081bd4",
-      "collected_at": "2026-12-15 04:21",
-      "analyzed_at": "2026-12-15 04:23",
-      "market": "국장",
-      "source": "매일경제 경제",
-      "title": "한국은행, 13년 만에 실물 금 매입… 국내 생산 금은 사상 최초",
-      "original_title": "한은, 13년만에 金 사들였다",
-      "url": "https://www.mk.co.kr/news/economy/12233977",
-      "rss_summary": "한국은행이 사상 처음으로 국내에서 생산된 금을 매입했다고 14일 밝혔다. 한은이 실물 금을 사들인 것은 2013년 이후 13년 만이다. 이번 매입으로 한은의 금 보유량은 104.7..",
-      "category": "#사실",
-      "weight": "상",
-      "time_horizon": "중기(1~2분기)",
-      "trigger": "한국은행의 다음 외환보유액 통계 공표일 및 분기별 외자운용 현황 보고 시점",
-      "facts": "한국은행이 한국거래소(KRX) 금시장 인프라를 활용해 국내 금 생산업체의 수출 예정 물량 350㎏을 매입함. 한은이 실물 금을 사들인 것은 2013년 이후 13년 만이며, 국내 생산 금 매입은 사상 최초임. 이번 매입으로 한은의 총금 보유량은 104.75t으로 증가함.",
-      "four_steps": "1) 경기국면(Macro): 글로벌 인플레이션 및 지정학적 리스크 대응을 위한 각국 중앙은행의 자산 다변화 국면 / 2) 트렌드(Trend): 중앙은행들의 외환보유액 내 안전자산(금) 비중 제고 및 매입 경로 다변화 추세 / 3) 산업(Meso): 국내 금 생산 및 유통·거래소 인프라(KRX 금시장) 연계 산업 / 4) 기업(Micro): 국내 금 생산업체 및 한국예탁결제원 등 거래 인프라 관련 기관",
-      "unknowns_and_check": "모르는 영역: 이번에 매입한 국내 생산 금의 구체적인 매입 단가 및 국내 금 생산업체의 수혜 규모, 향후 추가 매입 계획의 구체적 일정.\n- 점검할 섹터·밸류체인 후보: KRX 금시장 참여 국내 금 생산업체, 귀금속 제련 및 유통 섹터.\n- 반증/리스크 변수: 글로벌 금 시세의 급격한 변동성, 국내 금 수급 및 수출 물량 변화.\n- 대조할 1차 공식 출처: 한국은행 경제통계시스템(ECOS), 한국거래소(KRX) 정보데이터시스템, 세계금위원회(WGC) 통계.",
-      "url_access_restricted": false
     },
     {
       "id": "55320c643762475d",
@@ -87,23 +68,23 @@
       "url_access_restricted": true
     },
     {
-      "id": "609f6d3e830b3723",
+      "id": "177eab2bc2081bd4",
       "collected_at": "2026-12-15 04:21",
-      "analyzed_at": "2026-12-15 04:22",
-      "market": "미장",
-      "source": "CNBC Finance",
-      "title": "세인트루이스 연은 총재 무살렘, 인플레이션 통제를 위해 '추가 몇 차례' 금리 인상 시사",
-      "original_title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-      "rss_summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
-      "category": "#전달",
-      "weight": "중",
-      "time_horizon": "단기(1개월)",
-      "trigger": "차기 연방공개시장위원회(FOMC) 회의 및 미국 소비자물가지수(CPI)·PCE 발표일",
-      "facts": "알베르토 무살렘 세인트루이스 연방준비은행 총재가 CNBC와의 인터뷰에서 인플레이션 억제를 위해 추가적인 금리 인상이 몇 차례 더 필요할 수 있다는 매파적 입장을 표명함.",
-      "four_steps": "1) 경기국면(Macro): 연방준비은행 고위 인사의 매파적 발언을 통해 인플레이션 압력이 여전히 잔존하며 통화정책 경로에 긴장감이 유지되고 있음을 시사 / 2) 트렌드(Trend): 인플레이션 고착화 우려에 따른 연준의 추가 금리 인상 가능성 대두 / 3) 산업(Meso): 고금리 장기화 및 추가 인상 가능성에 민감한 금융, 은행, 성장주 및 채권 시장의 변동성 확대 / 4) 기업(Micro): 자본 조달 비용 증가 및 할인율 상승에 따른 전반적인 기업 밸류에이션 재산정 압력",
-      "unknowns_and_check": "원문 접근 제한. 무살렘 총재의 발언이 향후 FOMC 투표권 행사 시 실제 투표 성향으로 이어질지, 혹은 시장에 어느 정도 선반영되었는지 알 수 없음. 점검할 섹터·밸류체인 후보: 은행·금융업, 대출 비중이 높은 기업, 성장주. 반증/리스크 변수: 향후 발표되는 고용 및 물가 지표의 급격한 둔화 여부. 대조할 1차 공식 출처: FRED(미국 연방준비제도 경제데이터), 미국 노동부 노동통계국(BLS), 연방준비제도(Fed) 공식 성명서.",
-      "url_access_restricted": true
+      "analyzed_at": "2026-12-15 04:23",
+      "market": "국장",
+      "source": "매일경제 경제",
+      "title": "한국은행, 13년 만에 실물 금 매입… 국내 생산 금은 사상 최초",
+      "original_title": "한은, 13년만에 金 사들였다",
+      "url": "https://www.mk.co.kr/news/economy/12233977",
+      "rss_summary": "한국은행이 사상 처음으로 국내에서 생산된 금을 매입했다고 14일 밝혔다. 한은이 실물 금을 사들인 것은 2013년 이후 13년 만이다. 이번 매입으로 한은의 금 보유량은 104.7..",
+      "category": "#사실",
+      "weight": "상",
+      "time_horizon": "중기(1~2분기)",
+      "trigger": "한국은행의 다음 외환보유액 통계 공표일 및 분기별 외자운용 현황 보고 시점",
+      "facts": "한국은행이 한국거래소(KRX) 금시장 인프라를 활용해 국내 금 생산업체의 수출 예정 물량 350㎏을 매입함. 한은이 실물 금을 사들인 것은 2013년 이후 13년 만이며, 국내 생산 금 매입은 사상 최초임. 이번 매입으로 한은의 총금 보유량은 104.75t으로 증가함.",
+      "four_steps": "1) 경기국면(Macro): 글로벌 인플레이션 및 지정학적 리스크 대응을 위한 각국 중앙은행의 자산 다변화 국면 / 2) 트렌드(Trend): 중앙은행들의 외환보유액 내 안전자산(금) 비중 제고 및 매입 경로 다변화 추세 / 3) 산업(Meso): 국내 금 생산 및 유통·거래소 인프라(KRX 금시장) 연계 산업 / 4) 기업(Micro): 국내 금 생산업체 및 한국예탁결제원 등 거래 인프라 관련 기관",
+      "unknowns_and_check": "모르는 영역: 이번에 매입한 국내 생산 금의 구체적인 매입 단가 및 국내 금 생산업체의 수혜 규모, 향후 추가 매입 계획의 구체적 일정.\n- 점검할 섹터·밸류체인 후보: KRX 금시장 참여 국내 금 생산업체, 귀금속 제련 및 유통 섹터.\n- 반증/리스크 변수: 글로벌 금 시세의 급격한 변동성, 국내 금 수급 및 수출 물량 변화.\n- 대조할 1차 공식 출처: 한국은행 경제통계시스템(ECOS), 한국거래소(KRX) 정보데이터시스템, 세계금위원회(WGC) 통계.",
+      "url_access_restricted": false
     },
     {
       "id": "c08017a6f7c0c094",
@@ -123,6 +104,25 @@
       "four_steps": "1) 경기국면(Macro): 고물가·고환율 환경 속에서 내수보다는 북미·유럽 등 글로벌 오프라인 채널 확장과 마케팅 효율화를 통한 이익 방어 국면 / 2) 트렌드(Trend): K-뷰티 브랜드의 북미 코스트코, 얼타뷰티 등 대형 오프라인 유통 채널 입점 및 카테고리 다변화 / 3) 산업(Meso): 화장품 제조 및 브랜드 섹터에서 공급망 차질 해소 여부와 해외 수출 지역 다변화가 실적 차별화를 결정 / 4) 기업(Micro): 달바글로벌의 4분기 자외선차단제 공급 정상화, 러시아 물류 차질 해소, B2B 비중 확대 및 마케팅비 효율화에 따른 수익성 개선 여부",
       "unknowns_and_check": "모르는 영역: 단기 환율 변동에 따른 구체적인 환차손 규모, 인플루언서 마케팅 축소에 따른 장기 브랜드 인지도 영향, 미국 코스트코 및 얼타뷰티의 실제 판매 회전율 데이터.\n점검할 섹터·밸류체인 후보: 화장품 브랜드사 및 ODM·OEM 밸류체인.\n반증/리스크 변수: 해외 오프라인 입점 속도 지연, 주요 수출국의 물류·통관 재발 생, 마케팅 축소에 따른 탑라인(매출) 성장세 둔화.\n대조할 1차 공식 출처: DART(달바글로벌 분기·반기·사업보고서), 관세청 수출입 무역통계(화장품류 수출 데이터).",
       "url_access_restricted": false
+    },
+    {
+      "id": "609f6d3e830b3723",
+      "collected_at": "2026-12-15 04:21",
+      "analyzed_at": "2026-12-15 04:22",
+      "market": "미장",
+      "source": "CNBC Finance",
+      "title": "세인트루이스 연은 총재 무살렘, 인플레이션 통제를 위해 '추가 몇 차례' 금리 인상 시사",
+      "original_title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "rss_summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+      "category": "#전달",
+      "weight": "중",
+      "time_horizon": "단기(1개월)",
+      "trigger": "차기 연방공개시장위원회(FOMC) 회의 및 미국 소비자물가지수(CPI)·PCE 발표일",
+      "facts": "알베르토 무살렘 세인트루이스 연방준비은행 총재가 CNBC와의 인터뷰에서 인플레이션 억제를 위해 추가적인 금리 인상이 몇 차례 더 필요할 수 있다는 매파적 입장을 표명함.",
+      "four_steps": "1) 경기국면(Macro): 연방준비은행 고위 인사의 매파적 발언을 통해 인플레이션 압력이 여전히 잔존하며 통화정책 경로에 긴장감이 유지되고 있음을 시사 / 2) 트렌드(Trend): 인플레이션 고착화 우려에 따른 연준의 추가 금리 인상 가능성 대두 / 3) 산업(Meso): 고금리 장기화 및 추가 인상 가능성에 민감한 금융, 은행, 성장주 및 채권 시장의 변동성 확대 / 4) 기업(Micro): 자본 조달 비용 증가 및 할인율 상승에 따른 전반적인 기업 밸류에이션 재산정 압력",
+      "unknowns_and_check": "원문 접근 제한. 무살렘 총재의 발언이 향후 FOMC 투표권 행사 시 실제 투표 성향으로 이어질지, 혹은 시장에 어느 정도 선반영되었는지 알 수 없음. 점검할 섹터·밸류체인 후보: 은행·금융업, 대출 비중이 높은 기업, 성장주. 반증/리스크 변수: 향후 발표되는 고용 및 물가 지표의 급격한 둔화 여부. 대조할 1차 공식 출처: FRED(미국 연방준비제도 경제데이터), 미국 노동부 노동통계국(BLS), 연방준비제도(Fed) 공식 성명서.",
+      "url_access_restricted": true
     },
     {
       "id": "5909f60bf1c7e5bb",
@@ -201,25 +201,6 @@
       "url_access_restricted": true
     },
     {
-      "id": "33555a23fa0305cd",
-      "collected_at": "2026-12-14 17:36",
-      "analyzed_at": "2026-12-15 04:22",
-      "market": "미장",
-      "source": "CNBC Top News",
-      "title": "애널리스트: 엔비디아가 가이던스를 하향 조정하는 것이 반도체 섹터에 도움이 될 것이라는 주장의 배경",
-      "original_title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-      "rss_summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
-      "category": "#전달",
-      "weight": "중",
-      "time_horizon": "중기(1~2분기)",
-      "trigger": "엔비디아의 다음 분기 실적 발표 및 2027년 연간 매출 가이드라인 수정 여부 공시일",
-      "facts": "클레이 그룹의 분석에 따르면, 경쟁사들이 실적 추정치를 하향 조정하는 상황에서 엔비디아가 2027년 매출 성장률 전망치를 기존 75%에서 55~60% 수준으로 낮추는 것이 투자자들의 과도한 기대를 재설정하고 반도체 주가가 바닥을 찾는 데 도움이 될 수 있다고 진단함.",
-      "four_steps": "1) 경기국면(Macro): 고금리 및 AI 인프라 투자 정점론 속에서 빅테크의 밸류에이션 및 설비투자(CapEx) 효율성 검증 국면 / 2) 트렌드(Trend): AI 반도체 수요의 성장 둔화 우려 및 시장 기대치(눈높이)의 하향 조정 과정 / 3) 산업(Meso): 엔비디아 및 밸류체인(파운드리, 메모리, 장비 등) 전반의 실적 추정치 연쇄 조정 가능성 / 4) 기업(Micro): 엔비디아의 가이드던스 조정 여부가 전체 반도체 섹터의 센티먼트에 미치는 영향",
-      "unknowns_and_check": "원문 접근 제한. 엔비디아의 실제 가이드라인 하향 조정 여부 및 시장 선반영 수준은 기사만으로 확인 불가. 점검할 섹터·밸류체인 후보: AI 가속기 밸류체인(파운드리, HBM 등 메모리, 디자인하우스). 반증/리스크 변수: 엔비디아의 가이던스 유지 또는 상회에도 불구하고 개별 밸류체인 실적이 동반 꺾이는 경우. 대조할 1차 공식 출처: SEC EDGAR(엔비디아 분기보고서 10-Q / 연차보고서 10-K), 각 기업 IR 공시",
-      "url_access_restricted": true
-    },
-    {
       "id": "a6c08d2f9fce1d59",
       "collected_at": "2026-12-14 17:36",
       "analyzed_at": "2026-12-15 04:22",
@@ -237,6 +218,25 @@
       "four_steps": "1) 경기국면(Macro): 정부의 강력한 재정 지출 구조조정 및 세출 효율화 기조 유지 / 2) 트렌드(Trend): 제조업 분야의 디지털 전환(DX) 및 AI 융합(AX) 가속화, 공공 서비스 혁신 / 3) 산업(Meso): 지능형 팩토리, AI 솔루션, 자동차보험 및 손해보험 업계의 제도 변화 영향권 / 4) 기업(Micro): AI 솔루션 및 스마트팩토리 관련 IT 서비스 기업 및 손해보험사들의 정책 수혜 및 규제 변화 대응",
       "unknowns_and_check": "모르는 영역: 선정된 정책들이 실제 민간 기업 실적이나 주가에 미치는 구체적인 재무적 기여도 및 선반영 여부. / 점검할 섹터·밸류체인 후보: 스마트팩토리·제조 AI 솔루션 섹터, 손해보험 섹터. / 반증/리스크 변수: 정부 예산 집행 지연, 실효성 없는 개념검증(POC)에 그칠 위험, 자동차보험 제도 개편에 따른 민원 및 소송 증가. / 대조할 1차 공식 출처: 대한민국 전자관보, 기획예산처/산업통상부/국토교통부 보도자료, DART(각 기업 사업보고서).",
       "url_access_restricted": false
+    },
+    {
+      "id": "33555a23fa0305cd",
+      "collected_at": "2026-12-14 17:36",
+      "analyzed_at": "2026-12-15 04:22",
+      "market": "미장",
+      "source": "CNBC Top News",
+      "title": "애널리스트: 엔비디아가 가이던스를 하향 조정하는 것이 반도체 섹터에 도움이 될 것이라는 주장의 배경",
+      "original_title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "rss_summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+      "category": "#전달",
+      "weight": "중",
+      "time_horizon": "중기(1~2분기)",
+      "trigger": "엔비디아의 다음 분기 실적 발표 및 2027년 연간 매출 가이드라인 수정 여부 공시일",
+      "facts": "클레이 그룹의 분석에 따르면, 경쟁사들이 실적 추정치를 하향 조정하는 상황에서 엔비디아가 2027년 매출 성장률 전망치를 기존 75%에서 55~60% 수준으로 낮추는 것이 투자자들의 과도한 기대를 재설정하고 반도체 주가가 바닥을 찾는 데 도움이 될 수 있다고 진단함.",
+      "four_steps": "1) 경기국면(Macro): 고금리 및 AI 인프라 투자 정점론 속에서 빅테크의 밸류에이션 및 설비투자(CapEx) 효율성 검증 국면 / 2) 트렌드(Trend): AI 반도체 수요의 성장 둔화 우려 및 시장 기대치(눈높이)의 하향 조정 과정 / 3) 산업(Meso): 엔비디아 및 밸류체인(파운드리, 메모리, 장비 등) 전반의 실적 추정치 연쇄 조정 가능성 / 4) 기업(Micro): 엔비디아의 가이드던스 조정 여부가 전체 반도체 섹터의 센티먼트에 미치는 영향",
+      "unknowns_and_check": "원문 접근 제한. 엔비디아의 실제 가이드라인 하향 조정 여부 및 시장 선반영 수준은 기사만으로 확인 불가. 점검할 섹터·밸류체인 후보: AI 가속기 밸류체인(파운드리, HBM 등 메모리, 디자인하우스). 반증/리스크 변수: 엔비디아의 가이던스 유지 또는 상회에도 불구하고 개별 밸류체인 실적이 동반 꺾이는 경우. 대조할 1차 공식 출처: SEC EDGAR(엔비디아 분기보고서 10-Q / 연차보고서 10-K), 각 기업 IR 공시",
+      "url_access_restricted": true
     },
     {
       "id": "ac43397568c99a4f",
