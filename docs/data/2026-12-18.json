@@ -1,12 +1,12 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18 04:25",
+  "updated_at": "2026-12-18 06:13",
   "counts": {
     "done": 15,
     "done_no_pr": 15,
     "kr": 7,
     "us": 8,
-    "pending": 113,
+    "pending": 129,
     "error": 0
   },
   "articles": [
@@ -87,25 +87,6 @@
       "url_access_restricted": true
     },
     {
-      "id": "8992b44c45ebc3b2",
-      "collected_at": "2026-12-18 04:22",
-      "analyzed_at": "2026-12-18 04:23",
-      "market": "국장",
-      "source": "매일경제 증권",
-      "title": "마이크론 실적 잘 나오면 삼전·닉스도 오른다?…지난 성적표 뜯어보니",
-      "original_title": "마이크론 실적 잘 나오면 삼전닉스도 오른다?…지난 성적표 뜯어보니",
-      "url": "https://www.mk.co.kr/news/stock/12236692",
-      "rss_summary": "삼전·닉스 동반 상승 5차례에 그쳐 평균 상승률 하이닉스가 삼전의 3배 “차기 분기 매출·수익성 전망이 관건”반도체 업계 ‘풍향계’로 불리는 미국 마이크론의 실적 발표를 하루 앞두..",
-      "category": "#분석",
-      "weight": "최상",
-      "time_horizon": "단기(1개월)",
-      "trigger": "마이크론 실적 발표 및 차기 분기 가이던스 공개 직후 국내 증시 개장일 및 5거래일 누적 주가 흐름",
-      "facts": "최근 12개 분기 동안 미국 마이크론 실적 발표 직후 삼성전자와 SK하이닉스가 동반 상승한 경우는 5차례(41.7%)에 불과했다. 상승 빈도는 삼성전자(66.7%)가 높았으나, 평균 등락률은 SK하이닉스(2.47%)가 삼성전자(0.83%)의 약 3배를 기록했다. 한편 실적 발표 직후 5거래일 누적 수익률은 마이너스로 전환되거나 상승폭이 둔화되는 경향이 뚜렷했다.",
-      "four_steps": "1) 경기국면(Macro): 글로벌 AI 투자 수익성 논란 및 거시경제 변수(인플레이션·유가 등)가 메모리 반도체 투자 심리에 복합적 영향 / 2) 트렌드(Trend): 마이크론의 실적 호조가 국내 대형 반도체주(삼성전자·SK하이닉스)에 단기 모멘텀을 주나, 5거래일 내 상승분 반납 등 '반짝 효과' 빈발 / 3) 산업(Meso): 글로벌 메모리 반도체 과점 체제 속 마이크론의 실적 및 차기 분기 매출·수익성 가이던스가 국내 업황의 주요 선행지표로 작용 / 4) 기업(Micro): HBM 수요 및 PC·모바일용 범용 메모리 수급 전망, 각 기업별 실적 연계성에 따라 주가 차별화 심화",
-      "unknowns_and_check": "모르는 영역: 마이크론 실적 가이던스에 반영된 개별 빅테크향 물량 계약의 구체적 단가 및 국내사(삼성전자·SK하이닉스)의 실질 수주 잔고 연동 여부\n점검할 섹터·밸류체인 후보: 국내 메모리 반도체 대형주 및 HBM 밸류체인\n반증/리스크 변수: 가이던스가 예상치를 상회하더라도 거시경제 악재나 범용 메모리 수요 부진으로 5거래일 내 주가 조정을 받는 패턴의 반복 여부\n대조할 1차 공식 출처: DART(삼성전자·SK하이닉스 분기보고서), SEC EDGAR(Micron 실적 보고서 10-Q/8-K), 미국 BEA·BLS(거시 지표)",
-      "url_access_restricted": false
-    },
-    {
       "id": "e9f251ecbcda9147",
       "collected_at": "2026-12-18 04:22",
       "analyzed_at": "2026-12-18 04:23",
@@ -144,23 +125,23 @@
       "url_access_restricted": true
     },
     {
-      "id": "19d7932753b9a95c",
+      "id": "8992b44c45ebc3b2",
       "collected_at": "2026-12-18 04:22",
-      "analyzed_at": "2026-12-18 04:22",
-      "market": "미장",
-      "source": "CNBC Economy",
-      "title": "유럽중앙은행(ECB), 영란은행(BOE)의 예상 밖 동결 이후 연준(Fed) 뒤따라 금리 인상 단행",
-      "original_title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "rss_summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
-      "category": "#사실",
-      "weight": "상",
+      "analyzed_at": "2026-12-18 04:23",
+      "market": "국장",
+      "source": "매일경제 증권",
+      "title": "마이크론 실적 잘 나오면 삼전·닉스도 오른다?…지난 성적표 뜯어보니",
+      "original_title": "마이크론 실적 잘 나오면 삼전닉스도 오른다?…지난 성적표 뜯어보니",
+      "url": "https://www.mk.co.kr/news/stock/12236692",
+      "rss_summary": "삼전·닉스 동반 상승 5차례에 그쳐 평균 상승률 하이닉스가 삼전의 3배 “차기 분기 매출·수익성 전망이 관건”반도체 업계 ‘풍향계’로 불리는 미국 마이크론의 실적 발표를 하루 앞두..",
+      "category": "#분석",
+      "weight": "최상",
       "time_horizon": "단기(1개월)",
-      "trigger": "차기 유로존 소비자물가지수(HICP) 발표일 및 ECB 통화정책 회의",
-      "facts": "유럽중앙은행(ECB)이 새로운 거시경제 전망을 통해 인플레이션율이 2026년과 2027년에 평균 3.1%를 기록하고, 2029년이 되어서야 목표치인 2%로 복귀할 것으로 전망하며 연준에 이어 금리 인상을 단행했다.",
-      "four_steps": "1) 경기국면(Macro): 글로벌 주요 중앙은행들의 물가 압정 지속 및 인플레이션 장기화 국면 / 2) 트렌드(Trend): 인플레이션 하락 정체에 따른 긴축 기조 재개 또는 장기화 / 3) 산업(Meso): 고금리 환경 장기화에 따른 유로존 금융, 부동산 및 자본시장 부담 가중 / 4) 기업(Micro): 유로존 내 차입 비용 상승으로 인한 기업 마진 압박 및 투자 위축 가능성",
-      "unknowns_and_check": "원문 접근 제한. 모르는 영역: 구체적인 금리 인상 폭, 시장 반응, 개별 기업 실적 영향, 연준 및 BOE와의 세부 정책 공조 배경. 점검할 섹터·밸류체인 후보: 유로존 은행업종, 수출 주도형 제조업, 글로벌 채권 시장. 반증/리스크 변수: 예상보다 빠른 물가 하락세 전환, 유로존 경기 침체 심화로 인한 조기 피벗 가능성. 대조할 1차 공식 출처: ECB 공식 보도자료, Eurostat(유로stat) 물가 통계.",
-      "url_access_restricted": true
+      "trigger": "마이크론 실적 발표 및 차기 분기 가이던스 공개 직후 국내 증시 개장일 및 5거래일 누적 주가 흐름",
+      "facts": "최근 12개 분기 동안 미국 마이크론 실적 발표 직후 삼성전자와 SK하이닉스가 동반 상승한 경우는 5차례(41.7%)에 불과했다. 상승 빈도는 삼성전자(66.7%)가 높았으나, 평균 등락률은 SK하이닉스(2.47%)가 삼성전자(0.83%)의 약 3배를 기록했다. 한편 실적 발표 직후 5거래일 누적 수익률은 마이너스로 전환되거나 상승폭이 둔화되는 경향이 뚜렷했다.",
+      "four_steps": "1) 경기국면(Macro): 글로벌 AI 투자 수익성 논란 및 거시경제 변수(인플레이션·유가 등)가 메모리 반도체 투자 심리에 복합적 영향 / 2) 트렌드(Trend): 마이크론의 실적 호조가 국내 대형 반도체주(삼성전자·SK하이닉스)에 단기 모멘텀을 주나, 5거래일 내 상승분 반납 등 '반짝 효과' 빈발 / 3) 산업(Meso): 글로벌 메모리 반도체 과점 체제 속 마이크론의 실적 및 차기 분기 매출·수익성 가이던스가 국내 업황의 주요 선행지표로 작용 / 4) 기업(Micro): HBM 수요 및 PC·모바일용 범용 메모리 수급 전망, 각 기업별 실적 연계성에 따라 주가 차별화 심화",
+      "unknowns_and_check": "모르는 영역: 마이크론 실적 가이던스에 반영된 개별 빅테크향 물량 계약의 구체적 단가 및 국내사(삼성전자·SK하이닉스)의 실질 수주 잔고 연동 여부\n점검할 섹터·밸류체인 후보: 국내 메모리 반도체 대형주 및 HBM 밸류체인\n반증/리스크 변수: 가이던스가 예상치를 상회하더라도 거시경제 악재나 범용 메모리 수요 부진으로 5거래일 내 주가 조정을 받는 패턴의 반복 여부\n대조할 1차 공식 출처: DART(삼성전자·SK하이닉스 분기보고서), SEC EDGAR(Micron 실적 보고서 10-Q/8-K), 미국 BEA·BLS(거시 지표)",
+      "url_access_restricted": false
     },
     {
       "id": "e830457bd19be21d",
@@ -201,6 +182,25 @@
       "url_access_restricted": false
     },
     {
+      "id": "19d7932753b9a95c",
+      "collected_at": "2026-12-18 04:22",
+      "analyzed_at": "2026-12-18 04:22",
+      "market": "미장",
+      "source": "CNBC Economy",
+      "title": "유럽중앙은행(ECB), 영란은행(BOE)의 예상 밖 동결 이후 연준(Fed) 뒤따라 금리 인상 단행",
+      "original_title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "rss_summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+      "category": "#사실",
+      "weight": "상",
+      "time_horizon": "단기(1개월)",
+      "trigger": "차기 유로존 소비자물가지수(HICP) 발표일 및 ECB 통화정책 회의",
+      "facts": "유럽중앙은행(ECB)이 새로운 거시경제 전망을 통해 인플레이션율이 2026년과 2027년에 평균 3.1%를 기록하고, 2029년이 되어서야 목표치인 2%로 복귀할 것으로 전망하며 연준에 이어 금리 인상을 단행했다.",
+      "four_steps": "1) 경기국면(Macro): 글로벌 주요 중앙은행들의 물가 압정 지속 및 인플레이션 장기화 국면 / 2) 트렌드(Trend): 인플레이션 하락 정체에 따른 긴축 기조 재개 또는 장기화 / 3) 산업(Meso): 고금리 환경 장기화에 따른 유로존 금융, 부동산 및 자본시장 부담 가중 / 4) 기업(Micro): 유로존 내 차입 비용 상승으로 인한 기업 마진 압박 및 투자 위축 가능성",
+      "unknowns_and_check": "원문 접근 제한. 모르는 영역: 구체적인 금리 인상 폭, 시장 반응, 개별 기업 실적 영향, 연준 및 BOE와의 세부 정책 공조 배경. 점검할 섹터·밸류체인 후보: 유로존 은행업종, 수출 주도형 제조업, 글로벌 채권 시장. 반증/리스크 변수: 예상보다 빠른 물가 하락세 전환, 유로존 경기 침체 심화로 인한 조기 피벗 가능성. 대조할 1차 공식 출처: ECB 공식 보도자료, Eurostat(유로stat) 물가 통계.",
+      "url_access_restricted": true
+    },
+    {
       "id": "a143b12c19bf14a2",
       "collected_at": "2026-12-17 09:56",
       "analyzed_at": "2026-12-18 04:25",
@@ -239,25 +239,6 @@
       "url_access_restricted": false
     },
     {
-      "id": "9d74c2b479eb9b7d",
-      "collected_at": "2026-12-17 09:56",
-      "analyzed_at": "2026-12-18 04:23",
-      "market": "미장",
-      "source": "CNBC Economy",
-      "title": "유럽 주요 중앙은행, 연준 뒤이어 연말 금리 인상 단행 전망",
-      "original_title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-      "rss_summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-      "category": "#사실",
-      "weight": "상",
-      "time_horizon": "단기(1개월)",
-      "trigger": "영국 중앙은행(BOE) 및 유럽중앙은행(ECB)의 통화정책 회의 결과 발표일 (목요일)",
-      "facts": "시장 참여자들은 영국 중앙은행(BOE)과 유럽중앙은행(ECB)이 목요일 회의에서 각각 0.25%포인트 금리 인상을 단행할 것으로 예상하고 있다. 이에 따라 기준금리는 영란은행 4.25%, ECB 2.75%에 도달할 것으로 전망된다.",
-      "four_steps": "1) 경기국면(Macro): 글로벌 주요 중앙은행들의 통화 긴축 및 금리 인상 국면 / 2) 트렌드(Trend): 연준(Fed)의 정책 기조를 추종하는 글로벌 통화정책 동조화 현상 / 3)산업(Meso): 유럽권 은행 및 금융 섹터의 순이자마진(NIM) 및 자금 조달 비용 변화 / 4) 기업(Micro): 유럽 주요 상업은행 및 글로벌 금융기관의 실적 민감도 변화",
-      "unknowns_and_check": "원문 접근 제한. 시장에 이미 반영된 금리 인상 폭 외 추가 매파적/비둘기파적 가이던스 유무는 알 수 없음. 점검할 섹터·밸류체인 후보: 유럽 은행주, 환율(EUR/USD, GBP/USD), 채권 금리 / 반증/리스크 변수: 예상치 부합 시 '뉴스에 賣' 현상 발생 가능성 및 동결·속도 조절 시그널 / 대조할 1차 공식 출처: 각국 중앙은행 공식 발표 (Bank of England, European Central Bank 보도자료 및 통화정책 성명서)",
-      "url_access_restricted": true
-    },
-    {
       "id": "cd9ffff5884b61b3",
       "collected_at": "2026-12-17 09:56",
       "analyzed_at": "2026-12-18 04:23",
@@ -275,6 +256,25 @@
       "four_steps": "1) 경기국면(Macro): 원·달러 환율 하락(원화 강세) 압력이 대형 수출주의 환산 이익에 부담을 주는 국면 / 2) 트렌드(Trend): AI 인프라 투자 지속에 따른 고대역폭메모리(HBM) 및 고부가가치 메모리 중심의 제품 믹스 개선 / 3) 산업(Meso): 메모리 반도체 공급 제약 및 자연 감산 효과로 인한 계약가격 방어력 유지 / 4) 기업(Micro): 삼성전자의 HBM 점유율 확대 및 비메모리(파운드리) 적자 축소 여부가 전사 이익 체력을 결정",
       "unknowns_and_check": "모르는 영역: 실제 2027년 연간 매크로 환율 흐름의 변동성, 고객사향 HBM 실제 점유율 세부 수치, 경쟁사의 공급량 확대 시기. 점검할 섹터·밸류체인 후보: 국내 반도체 대형주 및 HBM 소부장(소재·부품·장비) 밸류체인. 반증/리스크 변수: 메모리 계약가격의 조기 하락 전환, HBM 점유율 반등 지연, 모바일·디스플레이 부문 원가 악화. 대조할 1차 공식 출처: DART(삼성전자 분기·반기·사업보고서), ECOS(한국은행 경제통계시스템 원·달러 환율 데이터)",
       "url_access_restricted": false
+    },
+    {
+      "id": "9d74c2b479eb9b7d",
+      "collected_at": "2026-12-17 09:56",
+      "analyzed_at": "2026-12-18 04:23",
+      "market": "미장",
+      "source": "CNBC Economy",
+      "title": "유럽 주요 중앙은행, 연준 뒤이어 연말 금리 인상 단행 전망",
+      "original_title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "rss_summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+      "category": "#사실",
+      "weight": "상",
+      "time_horizon": "단기(1개월)",
+      "trigger": "영국 중앙은행(BOE) 및 유럽중앙은행(ECB)의 통화정책 회의 결과 발표일 (목요일)",
+      "facts": "시장 참여자들은 영국 중앙은행(BOE)과 유럽중앙은행(ECB)이 목요일 회의에서 각각 0.25%포인트 금리 인상을 단행할 것으로 예상하고 있다. 이에 따라 기준금리는 영란은행 4.25%, ECB 2.75%에 도달할 것으로 전망된다.",
+      "four_steps": "1) 경기국면(Macro): 글로벌 주요 중앙은행들의 통화 긴축 및 금리 인상 국면 / 2) 트렌드(Trend): 연준(Fed)의 정책 기조를 추종하는 글로벌 통화정책 동조화 현상 / 3)산업(Meso): 유럽권 은행 및 금융 섹터의 순이자마진(NIM) 및 자금 조달 비용 변화 / 4) 기업(Micro): 유럽 주요 상업은행 및 글로벌 금융기관의 실적 민감도 변화",
+      "unknowns_and_check": "원문 접근 제한. 시장에 이미 반영된 금리 인상 폭 외 추가 매파적/비둘기파적 가이던스 유무는 알 수 없음. 점검할 섹터·밸류체인 후보: 유럽 은행주, 환율(EUR/USD, GBP/USD), 채권 금리 / 반증/리스크 변수: 예상치 부합 시 '뉴스에 賣' 현상 발생 가능성 및 동결·속도 조절 시그널 / 대조할 1차 공식 출처: 각국 중앙은행 공식 발표 (Bank of England, European Central Bank 보도자료 및 통화정책 성명서)",
+      "url_access_restricted": true
     },
     {
       "id": "aaca7e03ceba3727",
