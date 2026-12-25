@@ -1,12 +1,12 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25 10:52",
+  "updated_at": "2026-12-26 04:23",
   "counts": {
     "done": 15,
     "done_no_pr": 15,
     "kr": 7,
     "us": 8,
-    "pending": 118,
+    "pending": 113,
     "error": 0
   },
   "articles": [
